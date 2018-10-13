@@ -11,5 +11,5 @@
 * По нажатию по экрану во время игры, парень будет подпрыгивать; 
 ## Скриншоты: 
 ![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/menu.JPG)
-![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/play.JPG)
+![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/score.JPG)
  
