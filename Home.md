@@ -9,4 +9,7 @@
 * Парень, который бежит за монетами;
 * Сами монеты появляющиеся на пути парню, которые появляются на его уровне и выше него;
 * По нажатию по экрану во время игры, парень будет подпрыгивать; 
+## Скриншоты: 
+![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/menu.JPG)
+![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/play.JPG)
  
