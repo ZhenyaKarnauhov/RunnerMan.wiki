@@ -12,7 +12,7 @@
 ## Скриншоты: 
 ![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/menu.JPG)
 ![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/score.JPG)
- 
+![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/RunMan.gif) 
 
 ***
 ## В плане : 
