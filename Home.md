@@ -13,3 +13,8 @@
 ![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/menu.JPG)
 ![](https://github.com/ZhenyaKarnauhov/RunnerMan/blob/master/android/assets/score.JPG)
  
+
+***
+## В плане : 
+* Добавить анимацию для персонажа.
+* Препятствия , которые нужно перепрыгивать.
